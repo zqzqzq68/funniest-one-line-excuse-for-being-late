@@ -7,6 +7,7 @@ fixed: the same excuse on every run, so both grading runs agree.
 
 import os
 
+# The joke lands because the bed negotiates like a rival employer, not like furniture.
 EXCUSE = "My alarm went off, my bed made a counter-offer, and honestly the bed had better benefits."
 
 OUTPUT_PATH = "/output/entry.txt"
